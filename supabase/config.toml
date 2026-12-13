@@ -1,0 +1,34 @@
+# Supabase CLI config for Clocked. Minimal: only what differs from the CLI defaults.
+project_id = "clocked"
+
+[api]
+enabled = true
+port = 54321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 54322
+major_version = 15
+
+[auth]
+enabled = true
+site_url = "clocked://"
+additional_redirect_urls = ["clocked://**"]
+jwt_expiry = 3600
+enable_signup = true
+
+# Email OTP fallback (6-digit code, no magic-link confirmation step).
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+otp_length = 6
+otp_expiry = 3600
+
+# Sign in with Apple via signInWithIdToken (native). client_id = the iOS bundle id.
+# Placeholder: set the secret in the dashboard / env before deploying.
+[auth.external.apple]
+enabled = true
+client_id = "com.adameltaha.clocked"
+secret = "env(SUPABASE_AUTH_EXTERNAL_APPLE_SECRET)"

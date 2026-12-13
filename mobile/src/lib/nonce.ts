@@ -1,4 +1,4 @@
-// Random ids and SHA-256 without extra native modules (expo-crypto isn't installed).
+// Random ids and SHA-256. On device, crypto-polyfill.ts backs getRandomValues with expo-crypto.
 // Used for queue event ids and the Sign in with Apple nonce.
 
 type CryptoLike = { getRandomValues?: (a: Uint8Array) => Uint8Array };

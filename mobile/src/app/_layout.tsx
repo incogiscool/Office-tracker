@@ -1,3 +1,4 @@
+import "@/lib/crypto-polyfill";
 // Registers the background geofence task (must be imported at module load, before any screen).
 import "@/lib/geofence";
 

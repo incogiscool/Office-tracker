@@ -8,7 +8,7 @@ export function useAppForeground(onForeground: () => void): void {
     cb.current = onForeground;
   });
   useEffect(() => {
-    let prev: AppStateStatus = AppState.currentState;
+    let prev: AppStateStatus | string | null | undefined = AppState.currentState;
     const sub = AppState.addEventListener("change", (next) => {
       if (next === "active" && prev !== "active") cb.current();
       prev = next;

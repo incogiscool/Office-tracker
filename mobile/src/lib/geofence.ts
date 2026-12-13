@@ -10,6 +10,10 @@ import { clearPresence, enqueueEvent, flushQueue, readPresence, transitionFor } 
 import type { PresenceState } from "./queue";
 import type { Office } from "./types";
 
+/** SPEC §2.7: permission copy, word for word. */
+export const PRIVACY_COPY =
+  "Clocked only notices when you enter or leave the office. It never records where you are anywhere else.";
+
 export const GEOFENCE_TASK = "clocked-office-geofence";
 /** iOS monitors at most 20 regions per app. */
 export const MAX_REGIONS = 20;

@@ -111,7 +111,7 @@ export default function TodayScreen() {
         <Banner
           emoji="🌿"
           tone="success"
-          text={`${formatDuration(stats.data.week_seconds)} this week. Points stop at 12 h a day; rest counts too.`}
+          text={`${formatDuration(stats.data.week_seconds)} this week. Rest counts too: points stop at 12 h a day.`}
         />
       ) : null}
 

@@ -19,7 +19,7 @@ const light = {
   danger: "#E5484D",
   dangerSoft: "#FDE4E4",
   fire: "#FF7A1A",
-  heat: ["#ECEAF3", "#D6CCFD", "#A893FA", "#7C5CF6", "#5634D6"] as const,
+  heat: ["#ECEAF3", "#D6CCFD", "#A893FA", "#7C5CF6", "#5634D6"] as readonly [string, string, string, string, string],
 };
 
 const dark: typeof light = {

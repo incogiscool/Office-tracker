@@ -55,7 +55,7 @@ for t in "$HERE"/sql/*.sql; do
   else
     fail=1
     printf 'FAIL     %s\n' "$name"
-    echo "$out" | grep -v '^NOTICE' | sed 's/^/         /'
+    echo "$out" | grep -E 'ERROR|FAIL|DETAIL|HINT|CONTEXT|LINE' | sed 's/^/         /'
   fi
 done
 

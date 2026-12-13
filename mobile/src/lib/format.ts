@@ -262,6 +262,17 @@ const ERROR_MESSAGES: Record<string, string> = {
   invalid_range: "Visits must be 3 min to 16 h long and not in the future.",
   overlap: "That overlaps a visit you already have.",
   office_limit: "A group can have up to 20 offices.",
+  not_authenticated: "You're signed out. Sign in again.",
+  invalid_name: "Names must be 1–30 characters.",
+  invalid_timezone: "That timezone isn't valid.",
+  invalid_avatar: "Pick a single emoji.",
+  invalid_visibility: "Something went wrong saving that.",
+  invalid_token: "Couldn't register for notifications.",
+  invalid_work_days: "Pick at least one work day.",
+  invalid_location: "That location isn't valid.",
+  invalid_radius: "Radius must be 100–1000 m.",
+  not_found: "That no longer exists. Pull to refresh.",
+  bad_period: "Something went wrong loading that.",
   network: "You're offline. Check your connection and try again.",
 };
 

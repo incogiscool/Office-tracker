@@ -89,6 +89,11 @@ select clocked_test.act_as_role('service_role');
 select clocked_test.eq((select count(*)::int from internal_group_leaderboard(:'ga', 'today')), 2, 'service_role: internal leaderboard');
 select clocked_test.throws(format('select * from internal_group_leaderboard(%L, ''year'')', :'ga'), 'bad_period');
 select clocked_test.eq(auto_close_visits(), 0, 'service_role: auto_close_visits');
+-- the notify edge function reads groups / push_tokens and prunes dead tokens
+select clocked_test.eq((select count(*)::int from groups), 2, 'service_role reads all groups (bypasses RLS)');
+select clocked_test.eq((select count(*)::int from push_tokens), 2, 'service_role reads push tokens');
+delete from push_tokens where token = 'tok-bob';
+select clocked_test.eq((select count(*)::int from push_tokens), 1, 'service_role deletes push tokens');
 
 -- bad period for clients too
 select clocked_test.act_as(:'alice');

@@ -75,6 +75,7 @@ Stats
 - `get_my_days(p_from date, p_to date) → table(day date, seconds bigint, first_in timestamptz, last_out timestamptz, points int, edited boolean, auto_closed boolean)` — only days with seconds > 0.
 - `get_my_stats() → jsonb` `{ streak, best_streak, best_day_seconds, week_seconds, week_points, month_seconds, total_seconds }`
 - `get_badges(p_user uuid default null) → table(badge text, earned_at date)` — null = caller; any member of the same group.
+- Extra error codes: `not_authenticated`, `invalid_name`, `invalid_timezone`, `invalid_avatar`, `invalid_visibility`, `invalid_token`, `invalid_work_days`, `invalid_location`, `invalid_radius`, `not_found`, `bad_period`.
 - Own visits: `select * from visits where entered_at >= … order by entered_at desc` (RLS).
 
 Owner only (Err `not_owner`)

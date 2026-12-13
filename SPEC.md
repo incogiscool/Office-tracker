@@ -167,10 +167,12 @@ Rough size: **~1–2 weeks** solo for 1–4, polish after.
 
 ---
 
-## 10. Open questions
+## 10. Decisions taken for v1 (change any time)
 
-1. One office, or several (each friend's own office, one shared board)?
-2. Work days: Mon–Fri or Sun–Thu? Timezone Dubai?
-3. Default visibility: `times` or `totals`?
-4. Android needed for any friend?
-5. Points (sec. 5) or plain hours on the main board?
+1. One group per user; a group can have up to 20 offices, one shared board.
+2. Work days Mon–Fri, timezone Asia/Dubai (both editable in Admin).
+3. Default visibility: `times`.
+4. iOS only.
+5. Board ranks by points; hours, in/out and streak are one tap away.
+
+Details: `CONTRACT.md`.

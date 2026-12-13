@@ -39,6 +39,17 @@ const KNOWN: ApiErrorCode[] = [
   "invalid_range",
   "overlap",
   "office_limit",
+  "not_authenticated",
+  "invalid_name",
+  "invalid_timezone",
+  "invalid_avatar",
+  "invalid_visibility",
+  "invalid_token",
+  "invalid_work_days",
+  "invalid_location",
+  "invalid_radius",
+  "not_found",
+  "bad_period",
 ];
 
 function toApiError(err: { message?: string } | null): ApiError {
